@@ -10,7 +10,6 @@ Repositório contendo os scripts em R, dados de herbário e produtos gráficos d
 * **`dados_processados/`**: Tabelas tratadas e organizadas (*tidy data*) utilizadas diretamente nas análises estatísticas e gráficas.
 * **`scripts/`**: Códigos em linguagem R para limpeza de dados, testes de hipóteses (Qui-quadrado) e geração de visualizações.
 * **`figuras/`**: Gráficos exportados em alta resolução ilustrando a distribuição por estados, municípios, décadas e coletores.
-* **`Vitoria_Chaves_Slides_Vochysia_tucanorum.pptx.pptx`**: Apresentação final sintetizando a metodologia e os principais resultados obtidos.
 
 ---
 
