@@ -1,4 +1,4 @@
-# Análise Ecológica e Padrões de Distribuição de *Vochysia tucanorum* Mart.
+# Análise Ecológica e Padrões de Distribuição de *Vochysia tucanorum* Mart. depositadas no Herbário UFG
 
 Repositório contendo os scripts em R, dados de herbário e produtos gráficos desenvolvidos para a análise espacial, temporal e de esforço amostral de *Vochysia tucanorum* (Vochysiaceae).
 
